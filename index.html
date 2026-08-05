@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/start-react/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/adasa-blog/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>عدسة | عالم التصوير الفوتوغرافي</title>
     <meta
@@ -15,10 +15,20 @@
       href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;900&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/start-react/assets/index-B7Xk_MSr.js"></script>
-    <link rel="stylesheet" crossorigin href="/start-react/assets/index-kixi-Uzq.css">
+    <script type="module" crossorigin src="/adasa-blog/assets/index-B7Xk_MSr.js"></script>
+    <link rel="stylesheet" crossorigin href="/adasa-blog/assets/index-kixi-Uzq.css">
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      // Pairs with public/404.html — restores the real path that GitHub Pages
+      // redirected here, before React Router reads the URL. No-op on Vercel.
+      (function () {
+        var redirect = new URLSearchParams(window.location.search).get("redirect");
+        if (redirect) {
+          window.history.replaceState(null, "", window.location.pathname.replace(/\/$/, "") + "/" + redirect);
+        }
+      })();
+    </script>
   </body>
 </html>
