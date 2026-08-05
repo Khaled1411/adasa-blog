@@ -15,7 +15,6 @@ const socialIcons = {
     <path d="M22 12s0-3-.4-4.4a2.9 2.9 0 0 0-2-2C17.9 5.2 12 5.2 12 5.2s-5.9 0-7.6.4a2.9 2.9 0 0 0-2 2C2 9 2 12 2 12s0 3 .4 4.4a2.9 2.9 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.9 2.9 0 0 0 2-2C22 15 22 12 22 12ZM10 15.4V8.6l6 3.4-6 3.4Z" />
   ),
 };
-
 export default function Footer() {
   return (
     <footer className="border-t border-ink-border bg-ink-soft">

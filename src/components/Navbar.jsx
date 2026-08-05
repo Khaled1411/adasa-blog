@@ -1,16 +1,13 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { siteInfo } from "../data";
-
 const links = [
   { to: "/", label: "الرئيسية" },
   { to: "/blog", label: "المدونة" },
   { to: "/about", label: "من نحن" },
 ];
-
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-
   return (
     <header className="sticky top-0 z-50 border-b border-ink-border/80 bg-ink/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
